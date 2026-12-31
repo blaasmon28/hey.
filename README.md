@@ -11,6 +11,6 @@ I respect your decision, and will not dm you again.
 I am not sure If I should send you this or not, maybe I will not.
 But you know I think you'll find this.
 I just wanted to make my side clear. 
-
+And I'll take care of Pip! don't worry at all!
 I got to know about many things, thanks Penny. I am so grateful. ;>
 Good bye Penny, thanks for all those great memories.
